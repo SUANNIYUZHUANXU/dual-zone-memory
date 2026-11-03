@@ -18,11 +18,19 @@
 >
 > **What This Document Is Not**
 >
-> - Not a full academic paper with comprehensive benchmarking and ablation studies.
-> - Does not claim state‑of‑the‑art results on any current standard leaderboard.
-> - Due to the limited engineering and compute resources of an independent researcher, the proof‑of‑concept experiments for the mechanisms described herein are yet to be completed. This is precisely the core motivation for making this document public — we seek researchers with reproducibility capability to jointly advance this paradigm to a measurable stage.
->
-> We are fully aware that grand narratives without experimental backing can easily degenerate into empty speculation. Therefore, the significance of this document is not to “declare victory,” but to “mark a path that no one has yet walked.” We welcome all forms of examination, questioning, reproduction, and collaboration.
+Note on Scope and Positioning
+
+This repository/study does not constitute a fully-fledged academic paper featuring exhaustive benchmarks and ablation studies.
+
+No claims are made regarding state-of-the-art (SOTA) performance on any current standard leaderboards.
+
+Constrained by the engineering and computational resources available to an independent researcher, the proof-of-concept (PoC) experiments for the proposed mechanisms have been completed (a demonstration video is available on this account). However, further in-depth validation of these mechanisms necessitates more extensive resources and professional collaborative efforts.
+
+Positioning Relative to Recent Works
+
+The recent proposal of "Weight Space Programming" by MIT highlights the potential of external models in editing weights, presenting an intriguing complement to my exploration of "endogenous continual learning within models." While Astra relies on external intelligence for offline diagnosis and one-shot editing, my "Dual-Zone Memory" mechanism is designed to enable the model to autonomously trigger and persistently write new concepts in a gradient-free manner during inference-time interactions.
+
+The objectives diverge: Astra repairs existing capabilities, whereas my mechanism creates new memories. The TSA timestamp (2026-06-20) precedes the public report of Astra, underscoring the independent exploratory value of this research path.
 
 ---
 
