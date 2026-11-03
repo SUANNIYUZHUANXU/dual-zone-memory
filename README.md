@@ -18,20 +18,26 @@
 >
 > **What This Document Is Not**
 >
-Note on Scope and Positioning
+## Scope and Positioning
 
-This repository/study does not constitute a fully-fledged academic paper featuring exhaustive benchmarks and ablation studies.
+> **Note:** This repository/study **does not constitute a fully-fledged academic paper** featuring exhaustive benchmarks and ablation studies. 
+> 
+> **No claims are made regarding state-of-the-art (SOTA) performance** on any current standard leaderboards. 
+> 
+> Constrained by the engineering and computational resources available to an independent researcher, the **proof-of-concept (PoC) experiments** for the proposed mechanisms have been completed (see the demonstration video below). However, further in-depth validation of these mechanisms necessitates more extensive resources and professional collaborative efforts.
 
-No claims are made regarding state-of-the-art (SOTA) performance on any current standard leaderboards.
+## 🎥 Demonstration Video
 
-Constrained by the engineering and computational resources available to an independent researcher, the proof-of-concept (PoC) experiments for the proposed mechanisms have been completed (a demonstration video is available on this account). However, further in-depth validation of these mechanisms necessitates more extensive resources and professional collaborative efforts.
+[![Proof-of-Concept Demo](https://img.youtube.com/vi/4fjDds_bw6E/maxresdefault.jpg)](https://www.youtube.com/watch?v=4fjDds_bw6E)
+*(Click the image above to watch the demonstration on YouTube. Note: The video is currently in Chinese, English subtitles are coming soon.)*
 
-Positioning Relative to Recent Works
+## Positioning Relative to Recent Works
 
-The recent proposal of "Weight Space Programming" by MIT highlights the potential of external models in editing weights, presenting an intriguing complement to my exploration of "endogenous continual learning within models." While Astra relies on external intelligence for offline diagnosis and one-shot editing, my "Dual-Zone Memory" mechanism is designed to enable the model to autonomously trigger and persistently write new concepts in a gradient-free manner during inference-time interactions.
+The recent proposal of **"Weight Space Programming" by MIT** highlights the potential of external models in editing weights, presenting an intriguing complement to my exploration of **"endogenous continual learning within models."** 
 
-The objectives diverge: Astra repairs existing capabilities, whereas my mechanism creates new memories. The TSA timestamp (2026-06-20) precedes the public report of Astra, underscoring the independent exploratory value of this research path.
+While Astra relies on external intelligence for offline diagnosis and one-shot editing, my **"Dual-Zone Memory"** mechanism is designed to enable the model to autonomously trigger and persistently write new concepts in a gradient-free manner during inference-time interactions. 
 
+The objectives diverge: Astra repairs existing capabilities, whereas my mechanism creates new memories. The **TSA (Trusted Timestamp Authority) timestamp (2026-06-20)** precedes the public report of Astra, underscoring the independent exploratory value of this research path.
 ---
 
 ## Chapter 1: The Intelligence Illusion and a Sheltered Road
