@@ -28,8 +28,8 @@
 
 ## 🎥 Demonstration Video
 
-[![Proof-of-Concept Demo](https://img.youtube.com/vi/4fjDds_bw6E/maxresdefault.jpg)](https://www.youtube.com/watch?v=4fjDds_bw6E)
-*(Click the image above to watch the demonstration on YouTube. Note: The video is currently in Chinese, English subtitles are coming soon.)*
+[![Proof-of-Concept Demo](https://img.youtube.com/vi/4fjDds_bw6E/maxresdefault.jpg)](https://youtu.be/v1J8V2aSMfE)
+*(Click the image above to watch the demonstration on YouTube.)*
 
 ## Positioning Relative to Recent Works
 
