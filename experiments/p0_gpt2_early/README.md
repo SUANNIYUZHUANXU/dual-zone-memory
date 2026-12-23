@@ -1,14 +1,11 @@
-# P0 Early Proof-of-Concept (GPT-2 124M)
+## Repository Scope
+This repository provides public scaffolding and early proof-of-concept evidence only.
+Full implementation details and calibrated parameters are withheld pending patent prosecution and NDA.
 
-This directory contains an early P0 experiment on GPT-2 (124M).
+Included:
+- Early P0 GPT-2 PoC evidence
+- Clean inference/restart verification script
+- GSM8K evaluation scaffold
+- Aggregated results and known limitations
 
-- Model: GPT-2 124M
-- Target: layer 6 `mlp.c_fc` weight
-- Method: scalar Hebbian-style local update, Top-K=10, eta=1e-5
-- Evidence: sparse column-wise weight modification, weight-diff distribution figure
-
-This is NOT the Qwen2.5-7B L1/L2 mechanism. 
-Patent application: 2026111114738  
-TSA timestamp: 2026-06-20 18:27:27 (UTC+8)  
-License: PolyForm Noncommercial 1.0.0  
 Commercial licensing contact: 327999898@qq.com
