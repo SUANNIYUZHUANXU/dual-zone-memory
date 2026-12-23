@@ -8,8 +8,6 @@ This directory contains only public validation scaffolding for the Qwen2.5-7B L1
 
 It does NOT include:
 - gradient-free local writing implementation;
-- direction construction from output-layer embeddings;
-- autocalibration / closed-loop correction;
 - multi-path merge / hardest-path calibration;
 - exact thresholds, calibration ratios, or raw experiment logs.
 
