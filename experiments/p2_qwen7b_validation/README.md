@@ -1,17 +1,16 @@
 # P2 Qwen2.5-7B Validation Scaffolding
 
-This directory contains only public validation scaffolding for the Qwen2.5-7B L1 proof-of-concept:
+This directory contains public validation scaffolding only:
 
 - `pure_inference.py`: minimal clean inference/restart verification script.
-- `eval_gsm8k.py`: GSM8K evaluation scaffold.
-- `docs/experiment_summary.md`: aggregated results and known limitations.
+- `eval_gsm8k.py`: offline GSM8K evaluation scaffold.
 
-It does NOT include:
-- gradient-free local writing implementation;
-- multi-path merge / hardest-path calibration;
-- exact thresholds, calibration ratios, or raw experiment logs.
+It does not contain the full implementation of the local weight-writing mechanism or calibrated parameters. Those remain withheld pending patent prosecution and NDA.
 
-Those remain withheld pending patent prosecution and NDA.
+Known public scope:
+- L1 single-entity PoC on Qwen2.5-7B-Instruct;
+- single RTX 5070 Ti Laptop validation;
+- aggregated results and limitations are documented separately.
 
 Patent application: 2026111114738  
 TSA timestamp: 2026-06-20 18:27:27 (UTC+8)  
